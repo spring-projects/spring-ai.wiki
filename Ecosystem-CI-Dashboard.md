@@ -2,7 +2,7 @@
 
 This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
-**Last updated:** 2026-01-26T17:05:29Z
+**Last updated:** 2026-01-27T06:24:25Z
 
 | Repository | Status | Branch | Latest Commit | Last Run |
 |------------|--------|--------|---------------|----------|
@@ -11,7 +11,7 @@ This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 | [spring-projects/spring-ai-integration-tests](https://github.com/spring-projects/spring-ai-integration-tests) | :x: | [main](https://github.com/spring-projects/spring-ai-integration-tests/actions?query=branch%3Amain) | [`e43e663`](https://github.com/spring-projects/spring-ai-integration-tests/commit/e43e663) | 2026-01-26 |
 | [spring-ai-community/spring-ai-tool-search-tool](https://github.com/spring-ai-community/spring-ai-tool-search-tool) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-tool-search-tool/actions?query=branch%3Amain) | [`386357c`](https://github.com/spring-ai-community/spring-ai-tool-search-tool/commit/386357c) | 2026-01-26 |
 | [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-agent-utils/actions?query=branch%3Amain) | [`991da0e`](https://github.com/spring-ai-community/spring-ai-agent-utils/commit/991da0e) | 2026-01-26 |
-| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`fa6d832`](https://github.com/spring-ai-community/mcp-security/commit/fa6d832) | 2026-01-26 |
+| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`e364028`](https://github.com/spring-ai-community/mcp-security/commit/e364028) | 2026-01-26 |
 | [spring-ai-community/mcp-annotations](https://github.com/spring-ai-community/mcp-annotations) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-annotations/actions?query=branch%3Amain) | [`b8aea21`](https://github.com/spring-ai-community/mcp-annotations/commit/b8aea21) | 2025-12-04 |
 
 ## Legend
@@ -23,7 +23,7 @@ This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
 ## Alert Policy
 
-Alerts are posted to [Issue #5334](https://github.com/spring-projects/spring-ai/issues/5334) when a dependency has been failing for **3+ days**.
+Alerts are posted to [Issue #5334](https://github.com/spring-projects/spring-ai/issues/5334) when a dependency has been failing for **2+ days**.
 
 Subscribe to that issue to receive CI failure notifications.
 
