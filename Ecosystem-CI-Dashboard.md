@@ -2,7 +2,7 @@
 
 This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
-**Last updated:** 2026-02-09T06:39:59Z
+**Last updated:** 2026-02-10T06:40:17Z
 
 | Repository | Status | Branch | Latest Commit | Last Run |
 |------------|--------|--------|---------------|----------|
@@ -11,7 +11,7 @@ This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 | [spring-projects/spring-ai-integration-tests](https://github.com/spring-projects/spring-ai-integration-tests) | :x: | [main](https://github.com/spring-projects/spring-ai-integration-tests/actions?query=branch%3Amain) | [`8be1502`](https://github.com/spring-projects/spring-ai-integration-tests/commit/8be1502) | 2026-02-09 |
 | [spring-ai-community/spring-ai-tool-search-tool](https://github.com/spring-ai-community/spring-ai-tool-search-tool) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-tool-search-tool/actions?query=branch%3Amain) | [`386357c`](https://github.com/spring-ai-community/spring-ai-tool-search-tool/commit/386357c) | 2026-01-26 |
 | [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-agent-utils/actions?query=branch%3Amain) | [`ba0ecf4`](https://github.com/spring-ai-community/spring-ai-agent-utils/commit/ba0ecf4) | 2026-02-06 |
-| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`2fc7d41`](https://github.com/spring-ai-community/mcp-security/commit/2fc7d41) | 2026-02-05 |
+| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`b3b6920`](https://github.com/spring-ai-community/mcp-security/commit/b3b6920) | 2026-02-09 |
 | [spring-ai-community/mcp-annotations](https://github.com/spring-ai-community/mcp-annotations) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-annotations/actions?query=branch%3Amain) | [`b8aea21`](https://github.com/spring-ai-community/mcp-annotations/commit/b8aea21) | 2025-12-04 |
 
 ## Legend
