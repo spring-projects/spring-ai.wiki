@@ -2,16 +2,16 @@
 
 This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
-**Last updated:** 2026-02-19T06:37:07Z
+**Last updated:** 2026-02-20T06:33:03Z
 
 | Repository | Status | Branch | Latest Commit | Last Run |
 |------------|--------|--------|---------------|----------|
-| [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | :white_check_mark: | [main](https://github.com/modelcontextprotocol/java-sdk/actions?query=branch%3Amain) | [`159eb96`](https://github.com/modelcontextprotocol/java-sdk/commit/159eb96) | 2026-02-18 |
+| [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | :grey_question: | [main](https://github.com/modelcontextprotocol/java-sdk/actions?query=branch%3Amain) | [`61dd99b`](https://github.com/modelcontextprotocol/java-sdk/commit/61dd99b) | 2026-02-19 |
 | [spring-projects/spring-ai-examples](https://github.com/spring-projects/spring-ai-examples) | :white_check_mark: | [main](https://github.com/spring-projects/spring-ai-examples/actions?query=branch%3Amain) | [`bdbda5b`](https://github.com/spring-projects/spring-ai-examples/commit/bdbda5b) | 2026-02-15 |
-| [spring-projects/spring-ai-integration-tests](https://github.com/spring-projects/spring-ai-integration-tests) | :x: | [main](https://github.com/spring-projects/spring-ai-integration-tests/actions?query=branch%3Amain) | [`0081460`](https://github.com/spring-projects/spring-ai-integration-tests/commit/0081460) | 2026-02-18 |
+| [spring-projects/spring-ai-integration-tests](https://github.com/spring-projects/spring-ai-integration-tests) | :x: | [main](https://github.com/spring-projects/spring-ai-integration-tests/actions?query=branch%3Amain) | [`0081460`](https://github.com/spring-projects/spring-ai-integration-tests/commit/0081460) | 2026-02-20 |
 | [spring-ai-community/spring-ai-tool-search-tool](https://github.com/spring-ai-community/spring-ai-tool-search-tool) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-tool-search-tool/actions?query=branch%3Amain) | [`386357c`](https://github.com/spring-ai-community/spring-ai-tool-search-tool/commit/386357c) | 2026-01-26 |
 | [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-agent-utils/actions?query=branch%3Amain) | [`ba0ecf4`](https://github.com/spring-ai-community/spring-ai-agent-utils/commit/ba0ecf4) | 2026-02-06 |
-| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`6b32df2`](https://github.com/spring-ai-community/mcp-security/commit/6b32df2) | 2026-02-17 |
+| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`8e1c006`](https://github.com/spring-ai-community/mcp-security/commit/8e1c006) | 2026-02-19 |
 | [spring-ai-community/mcp-annotations](https://github.com/spring-ai-community/mcp-annotations) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-annotations/actions?query=branch%3Amain) | [`a6c2d38`](https://github.com/spring-ai-community/mcp-annotations/commit/a6c2d38) | 2026-02-13 |
 
 ## Legend
