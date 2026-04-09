@@ -2,17 +2,17 @@
 
 This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
-**Last updated:** 2026-04-08T06:48:02Z
+**Last updated:** 2026-04-09T06:50:07Z
 
 | Repository | Status | Branch | Latest Commit | Last Run |
 |------------|--------|--------|---------------|----------|
-| [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | :white_check_mark: | [main](https://github.com/modelcontextprotocol/java-sdk/actions?query=branch%3Amain) | [`5e77762`](https://github.com/modelcontextprotocol/java-sdk/commit/5e77762) | 2026-04-04 |
+| [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | :white_check_mark: | [main](https://github.com/modelcontextprotocol/java-sdk/actions?query=branch%3Amain) | [`8fd9903`](https://github.com/modelcontextprotocol/java-sdk/commit/8fd9903) | 2026-04-08 |
 | [spring-projects/spring-ai-examples](https://github.com/spring-projects/spring-ai-examples) | :x: | [main](https://github.com/spring-projects/spring-ai-examples/actions?query=branch%3Amain) | [`2a6088d`](https://github.com/spring-projects/spring-ai-examples/commit/2a6088d) | 2026-04-05 |
 | [spring-projects/spring-ai-integration-tests](https://github.com/spring-projects/spring-ai-integration-tests) | :x: | [main](https://github.com/spring-projects/spring-ai-integration-tests/actions?query=branch%3Amain) | [`9faf26a`](https://github.com/spring-projects/spring-ai-integration-tests/commit/9faf26a) | 2026-04-08 |
-| [spring-ai-community/spring-ai-tool-search-tool](https://github.com/spring-ai-community/spring-ai-tool-search-tool) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-tool-search-tool/actions?query=branch%3Amain) | [`cca87df`](https://github.com/spring-ai-community/spring-ai-tool-search-tool/commit/cca87df) | 2026-03-30 |
-| [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-agent-utils/actions?query=branch%3Amain) | [`936604e`](https://github.com/spring-ai-community/spring-ai-agent-utils/commit/936604e) | 2026-04-07 |
-| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`3955443`](https://github.com/spring-ai-community/mcp-security/commit/3955443) | 2026-04-03 |
-| [spring-ai-community/mcp-annotations](https://github.com/spring-ai-community/mcp-annotations) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-annotations/actions?query=branch%3Amain) | [`ab5c206`](https://github.com/spring-ai-community/mcp-annotations/commit/ab5c206) | 2026-03-02 |
+| [spring-ai-community/spring-ai-tool-search-tool](https://github.com/spring-ai-community/spring-ai-tool-search-tool) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-tool-search-tool/actions?query=branch%3Amain) | [`9888e5e`](https://github.com/spring-ai-community/spring-ai-tool-search-tool/commit/9888e5e) | 2026-04-09 |
+| [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-agent-utils/actions?query=branch%3Amain) | [`c07ea0c`](https://github.com/spring-ai-community/spring-ai-agent-utils/commit/c07ea0c) | 2026-04-09 |
+| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`7832e93`](https://github.com/spring-ai-community/mcp-security/commit/7832e93) | 2026-04-08 |
+| [spring-ai-community/mcp-annotations](https://github.com/spring-ai-community/mcp-annotations) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-annotations/actions?query=branch%3Amain) | [`9680575`](https://github.com/spring-ai-community/mcp-annotations/commit/9680575) | 2026-04-09 |
 
 ## Legend
 
