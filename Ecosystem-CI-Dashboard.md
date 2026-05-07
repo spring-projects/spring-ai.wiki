@@ -2,7 +2,7 @@
 
 This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
-**Last updated:** 2026-05-06T07:11:56Z
+**Last updated:** 2026-05-07T07:16:36Z
 
 | Repository | Status | Branch | Latest Commit | Last Run |
 |------------|--------|--------|---------------|----------|
@@ -12,7 +12,7 @@ This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 | [spring-ai-community/spring-ai-tool-search-tool](https://github.com/spring-ai-community/spring-ai-tool-search-tool) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-tool-search-tool/actions?query=branch%3Amain) | [`9888e5e`](https://github.com/spring-ai-community/spring-ai-tool-search-tool/commit/9888e5e) | 2026-04-09 |
 | [spring-ai-community/spring-ai-agent-utils](https://github.com/spring-ai-community/spring-ai-agent-utils) | :white_check_mark: | [main](https://github.com/spring-ai-community/spring-ai-agent-utils/actions?query=branch%3Amain) | [`c07ea0c`](https://github.com/spring-ai-community/spring-ai-agent-utils/commit/c07ea0c) | 2026-04-09 |
 | [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-security/actions?query=branch%3Amain) | [`95b7812`](https://github.com/spring-ai-community/mcp-security/commit/95b7812) | 2026-04-18 |
-| [spring-ai-community/mcp-annotations](https://github.com/spring-ai-community/mcp-annotations) | :x: | [main](https://github.com/spring-ai-community/mcp-annotations/actions?query=branch%3Amain) | [`9f2990a`](https://github.com/spring-ai-community/mcp-annotations/commit/9f2990a) | 2026-04-11 |
+| [spring-ai-community/mcp-annotations](https://github.com/spring-ai-community/mcp-annotations) | :white_check_mark: | [main](https://github.com/spring-ai-community/mcp-annotations/actions?query=branch%3Amain) | [`422bd28`](https://github.com/spring-ai-community/mcp-annotations/commit/422bd28) | 2026-05-06 |
 
 ## Legend
 
