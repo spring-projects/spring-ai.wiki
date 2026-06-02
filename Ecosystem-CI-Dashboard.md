@@ -2,7 +2,7 @@
 
 This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
-**Last updated:** 2026-06-01T08:11:21Z
+**Last updated:** 2026-06-02T07:57:57Z
 
 | Repository | Status | Branch | Latest Commit | Last Run |
 |------------|--------|--------|---------------|----------|
