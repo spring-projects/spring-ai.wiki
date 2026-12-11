@@ -2,11 +2,11 @@
 
 This dashboard monitors the CI health of Spring AI ecosystem dependencies.
 
-**Last updated:** 2026-12-10T06:31:39Z
+**Last updated:** 2026-12-11T06:31:22Z
 
 | Repository | Status | Branch | Latest Commit | Last Run |
 |------------|--------|--------|---------------|----------|
-| [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | :white_check_mark: | [main](https://github.com/modelcontextprotocol/java-sdk/actions?query=branch%3Amain) | [`6c0a020`](https://github.com/modelcontextprotocol/java-sdk/commit/6c0a020) | 2026-12-07 |
+| [modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) | :white_check_mark: | [main](https://github.com/modelcontextprotocol/java-sdk/actions?query=branch%3Amain) | [`dbb9092`](https://github.com/modelcontextprotocol/java-sdk/commit/dbb9092) | 2026-12-10 |
 | [spring-projects/spring-ai-examples](https://github.com/spring-projects/spring-ai-examples) | :x: | [main](https://github.com/spring-projects/spring-ai-examples/actions?query=branch%3Amain) | [`1363e0b`](https://github.com/spring-projects/spring-ai-examples/commit/1363e0b) | 2026-12-06 |
 | [spring-projects/spring-ai-integration-tests](https://github.com/spring-projects/spring-ai-integration-tests) | :x: | [main](https://github.com/spring-projects/spring-ai-integration-tests/actions?query=branch%3Amain) | [`ed77b0b`](https://github.com/spring-projects/spring-ai-integration-tests/commit/ed77b0b) | 2026-07-03 |
 | [spring-ai-community/spring-ai-tool-search-tool](https://github.com/spring-ai-community/spring-ai-tool-search-tool) | :x: | [main](https://github.com/spring-ai-community/spring-ai-tool-search-tool/actions?query=branch%3Amain) | [`d8898b6`](https://github.com/spring-ai-community/spring-ai-tool-search-tool/commit/d8898b6) | 2026-06-14 |
